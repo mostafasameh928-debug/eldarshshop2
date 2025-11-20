@@ -1,0 +1,206 @@
+/* استيراد خط Playfair Display للفخامة (نتركه كما هو) */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&display=swap');
+
+body {
+    font-family: 'Playfair Display', serif;
+    background-color: #000000;
+    /* خلفية سوداء خالصة */
+    color: #f5f5f5;
+    /* لون أبيض نقي للنصوص */
+    margin: 0;
+    padding: 0;
+    direction: rtl;
+    text-align: right;
+}
+
+/* شريط التنقل (Navbar) */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    background-color: #000000;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 1px solid #1a1a1a;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: 700;
+    color: #a754b6;
+    /* لون ذهبي */
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    margin-right: 25px;
+    transition: color 0.3s;
+}
+
+.navbar a:hover {
+    color: #FFD700;
+}
+
+.shop-btn {
+    border: 1px solid #0e9a41;
+    padding: 8px 15px;
+    border-radius: 3px;
+    margin-right: 0;
+    color: #25862d !important;
+}
+
+/* القسم الرئيسي (Hero Section) */
+.hero {
+    height: 80vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    /* صورة خلفية ملابس فاخرة */
+    background: url('https://via.placeholder.com/1920x800/0a0a0a/FFD700?text=Noir+Fashion+Background') no-repeat center center/cover;
+    position: relative;
+    padding: 0 50px;
+}
+
+.hero-content {
+    background-color: rgba(0, 0, 0, 0.6);
+    padding: 40px;
+    border-radius: 0;
+    max-width: 700px;
+    border-top: 5px solid #57ac67;
+}
+
+.hero h1 {
+    font-size: 60px;
+    margin: 10px 0;
+    color: white;
+}
+
+.subtitle {
+    color: #5ca354;
+    font-style: italic;
+    font-size: 20px;
+}
+
+/* زر أساسي (Primary Button) */
+.primary-btn {
+    background-color: #00ff33;
+    color: #000000;
+    border: none;
+    padding: 12px 30px;
+    margin-top: 20px;
+    cursor: pointer;
+    border-radius: 5px;
+    font-size: 16px;
+    font-family: 'Playfair Display', serif;
+    transition: background-color 0.3s;
+}
+
+.primary-btn:hover {
+    background-color: #fff;
+}
+
+/* قسم المنتجات (Grid) - مكان الخدمات */
+.products-grid {
+    padding: 60px 50px;
+    text-align: center;
+    background-color: #0d0d0d;
+}
+
+.products-grid h2 {
+    font-size: 36px;
+    margin-bottom: 40px;
+    color: white;
+}
+
+.products-grid {
+    display: flex;
+    justify-content: space-around;
+    gap: 30px;
+}
+
+.product-card {
+    background-color: #1a1a1a;
+    padding: 30px;
+    border-radius: 5px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.7);
+    width: 30%;
+    border-left: 3px solid #00bbff;
+}
+
+.product-card h3 {
+    color: #3c96c6;
+    font-size: 24px;
+}
+
+.product-card p {
+    color: #ccc;
+    margin-bottom: 20px;
+}
+
+.buy-btn {
+    background-color: #248bb0;
+    color: #000000;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 3px;
+    cursor: pointer;
+    font-family: 'Playfair Display', serif;
+}
+
+.buy-btn:hover {
+    opacity: 0.9;
+}
+
+/* تنسيق قسم المعرض (الذي أصبح قسم المجموعة) */
+.gallery-section {
+    padding: 60px 50px;
+    background-color: #000000;
+    text-align: center;
+}
+
+.gallery-section h2 {
+    font-size: 36px;
+    margin-bottom: 50px;
+    color: white;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+.gallery-item {
+    overflow: hidden;
+    border-radius: 5px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.8);
+    transition: transform 0.3s ease-in-out;
+}
+
+.gallery-item:hover {
+    transform: scale(1.03);
+    border: 1px solid #00ff6a;
+    /* إطار ذهبي عند التمرير */
+}
+
+.gallery-item img {
+    width: 100%;
+    height: auto;
+    display: block;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+}
+
+/* التذييل (Footer) */
+.footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #000;
+    color: #666;
+    font-size: 14px;
+    border-top: 1px solid #1a1a1a;
+}

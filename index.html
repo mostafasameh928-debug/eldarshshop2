@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title></title>hoodie</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+
+<body>
+    <header class="navbar">
+        <div class="logo">𝔼𝕝_𝔻𝕒𝕣𝕤𝕙 𝕤𝕥𝕠𝕣𝕖🌆</div>
+        <nav>
+            <a href="#">الرئيسية</a>
+            <a href="#products">المنتجات</a>
+            <a href="#collection">المجموعة</a>
+            <a href="#" class="shop-btn">تسوق الآن</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content" data-aos="fade-down" data-aos-duration="1500">
+            <p class="subtitle">أناقة لا تتأثر بمرور الزمن</p>
+            <h1>Hoodie</h1>
+            <p>اكتشف مجموعتنا الحصرية من الأزياء الرجالية الفاخرة.</p>
+            <button id="discoverBtn" class="primary-btn" data-aos="zoom-in" data-aos-delay="500">استكشف
+                المجموعة</button>
+        </div>
+    </section>
+
+    <section id="products" class="products-grid">
+        <h2 data-aos="fade-zoom-in">قطع الموسم الأكثر تميزاً</h2>
+
+        <div class="product-card" data-aos="flip-up" data-aos-delay="100">
+            <h3>هودى اسود</h3>
+            <p>صنع فى مصر</p>
+            <button class="buy-btn">عرض التفاصيل</button>
+        </div>
+
+        <div class="product-card" data-aos="zoom-in" data-aos-delay="300">
+            <h3>هودى بسوسته</h3>
+            <p>أسود نقي، مريح وأنيق للاجتماعات.</p>
+            <button class="buy-btn">عرض التفاصيل</button>
+        </div>
+
+        <div class="product-card" data-aos="fade-up" data-aos-delay="500">
+            <h3>هودى اوف وايت</h3>
+            <p>صنع ى مصر</p>
+            <button class="buy-btn">عرض التفاصيل</button>
+        </div>
+    </section>
+
+    <section id="collection" class="gallery-section">
+        <h2 data-aos="fade-down">جديد مجموعتنا</h2>
+        <div class="gallery-grid">
+            <div class="gallery-item" data-aos="zoom-in" data-aos-delay="100">
+                <img src="hoodie.webp" alt="ستايل البدلة السوداء">
+            </div>
+            <div class="gallery-item" data-aos="zoom-in" data-aos-delay="300">
+                <img src="hoodie1.webp" alt="إطلالة كاجوال فاخرة">
+            </div>
+            <div class="gallery-item" data-aos="zoom-in" data-aos-delay="500">
+                <img src="hoodie3.webp" alt="اكسسوارات رجالية">
+            </div>
+            <div class="gallery-item" data-aos="zoom-in" data-aos-delay="700">
+                <img src="hoodie2webp.webp" alt="معطف طويل أنيق">
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p>&copy; 2024 The Noir Collection. جميع الحقوق محفوظة.</p>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            duration: 1200,
+            once: true
+        });
+    </script>
+    <script src="script.js"></script>
+</body>
+
+</html>
